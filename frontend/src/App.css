@@ -1,0 +1,237 @@
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.App-header nav {
+  margin-top: 20px;
+}
+
+.App-header nav button {
+  background-color: #61dafb;
+  border: none;
+  color: #282c34;
+  padding: 10px 20px;
+  margin: 0 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.App-header nav button.active {
+  background-color: #282c34;
+  color: #61dafb;
+  border: 2px solid #61dafb;
+}
+
+.App-header nav button:hover {
+  opacity: 0.8;
+}
+
+main {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sentiment-analyzer {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.sentiment-analyzer h2 {
+  margin-top: 0;
+}
+
+.tab-navigation {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.tab-navigation button {
+  flex: 1;
+  background-color: #f0f0f0;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.tab-navigation button.active {
+  background-color: #61dafb;
+  color: #282c34;
+}
+
+.tab-navigation button:first-child {
+  border-radius: 5px 0 0 5px;
+}
+
+.tab-navigation button:last-child {
+  border-radius: 0 5px 5px 0;
+}
+
+.sentiment-analyzer textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+}
+
+.sentiment-analyzer button {
+  background-color: #61dafb;
+  border: none;
+  color: #282c34;
+  padding: 10px 20px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.sentiment-analyzer button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.sentiment-analyzer .batch-input-row {
+  display: flex;
+  margin-bottom: 10px;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.sentiment-analyzer .batch-input-row textarea {
+  flex: 1;
+}
+
+.sentiment-analyzer .batch-input-row .remove-btn {
+  background-color: #f44336;
+  color: white;
+  padding: 5px 10px;
+  height: fit-content;
+  align-self: flex-start;
+}
+
+.sentiment-analyzer .batch-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.sentiment-analyzer .batch-actions button {
+  flex: 1;
+  margin: 0;
+}
+
+.sentiment-analyzer .result {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+}
+
+.sentiment-analyzer .result-content p {
+  margin: 10px 0;
+}
+
+.sentiment-analyzer .batch-results {
+  margin-top: 20px;
+}
+
+.sentiment-analyzer .batch-results h3 {
+  text-align: left;
+}
+
+.sentiment-analyzer .results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sentiment-analyzer .result-item {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+}
+
+.sentiment-analyzer .result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.sentiment-analyzer .result-text {
+  margin: 10px 0;
+  text-align: left;
+}
+
+.sentiment-analyzer .result-timestamp {
+  margin: 0;
+  text-align: left;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.report-dashboard {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.report-dashboard .chart-container {
+  margin: 20px 0;
+  height: 400px;
+}
+
+.report-dashboard .report-actions {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.report-dashboard button {
+  background-color: #61dafb;
+  border: none;
+  color: #282c34;
+  padding: 10px 20px;
+  margin: 0 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.error {
+  color: #f44336;
+  background-color: #ffebee;
+  padding: 10px;
+  border-radius: 4px;
+  margin: 10px 0;
+  border: 1px solid #f44336;
+}
